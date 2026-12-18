@@ -1,4 +1,4 @@
-﻿![TypeScript](./public/icon.png)
+﻿![Icon](./public/icon.png)
 
 # ExpoLMS
 
