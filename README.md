@@ -1,11 +1,7 @@
 ﻿![Icon](./public/icon.png)
 
-# ExpoLMS
+# ExpoLMS - Learning Management System
 
-- Learning Management System
-- Lecture Management Studio
-
-#
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-007ACC.svg)
 ![Go](https://img.shields.io/badge/Go-1.27.x-00ADD8.svg)
@@ -29,6 +25,8 @@ npm run dev
 ```
 
 ## Documentation
+
+### Lecture Management Studio
 
 #### Features
 
