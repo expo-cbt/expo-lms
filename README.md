@@ -2,6 +2,7 @@
 
 # ExpoLMS - Learning Management System
 
+Lecture Management Studio
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-007ACC.svg)
 ![Go](https://img.shields.io/badge/Go-1.27.x-00ADD8.svg)
@@ -17,16 +18,14 @@
 ## Setup
 
 ```sh
-git clone https://github.com/expo-cbt/lms.git
-cd lms
+git clone https://github.com/expo-cbt/expo-lms.git
+cd expo-lms
 
 npm install
 npm run dev
 ```
 
 ## Documentation
-
-### Lecture Management Studio
 
 #### Features
 
