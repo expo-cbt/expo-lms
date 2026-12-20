@@ -2,7 +2,7 @@
 
 # ExpoLMS - Learning Management System
 
-Lecture Management Studio
+Lecture Management Studio 💡
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-007ACC.svg)
 ![Go](https://img.shields.io/badge/Go-1.27.x-00ADD8.svg)
@@ -72,13 +72,21 @@ Generic
   - UserRole m:n
   - UserDetail 1:1
   - UserSettings 1:1
-- Resource
+- Entity
 - Role
 - Permission
 - RolePermission m:n
 - Settings
 - Notification
-- AuditLog
+- AuditLog (who did what, where and when)
+  - id
+  - who=userId (SYSTEM | USER:userId)
+  - what=action
+  - narration
+  - where=entity
+  - recordId
+  - snapshots {before, after}
+  - when=createdAt
 ```
 
 Core
@@ -105,13 +113,13 @@ Domain
   - ? BatchResource
 - Lecture
   - LectureAssessment
-  - LectureMaterial
+  - LectureResource
 - Attendance (batchId, lectureId, studentIds[], headCount, entryDate)
 - Assessment
   - AssessmentSubmission (score, grade, remarks)
 - ? Result (courseId, batchId)
   - ResultDetail
-- Material=ResourceLibrary 
+- Resource=Material
 ```
 
 ## Cheatsheet
